@@ -1,0 +1,39 @@
+diff --git L2J_Mobius_CT_2.6_HighFive/dist/game/data/scripts/ai/areas/Hellbound/AI/Zones/TowerOfNaia/TowerOfNaia.java L2J_Mobius_CT_2.6_HighFive/dist/game/data/scripts/ai/areas/Hellbound/AI/Zones/TowerOfNaia/TowerOfNaia.java
+index 8420e559bc0..bf70557afc2 100644
+--- L2J_Mobius_CT_2.6_HighFive/dist/game/data/scripts/ai/areas/Hellbound/AI/Zones/TowerOfNaia/TowerOfNaia.java
++++ L2J_Mobius_CT_2.6_HighFive/dist/game/data/scripts/ai/areas/Hellbound/AI/Zones/TowerOfNaia/TowerOfNaia.java
+@@ -633,7 +633,7 @@ public class TowerOfNaia extends AbstractNpcAI
+ 			
+ 			for (int i = 0; i < 10; i++)
+ 			{
+-				addSpawn(SPORE_BASIC, -45474, 247450, -13994, 49152, false, 0, false);
++				addSpawn(SPORE_BASIC, -45464, 246768, -14210, 49152, false, 0, false);
+ 			}
+ 		}
+ 		else if ((npcId == SPORE_BASIC) && (_challengeState == STATE_SPORE_CHALLENGE_IN_PROGRESS))
+diff --git L2J_Mobius_CT_2.6_HighFive/dist/game/data/stats/npcs/18500-18599.xml L2J_Mobius_CT_2.6_HighFive/dist/game/data/stats/npcs/18500-18599.xml
+index 8cd5908aae3..4b935b51d07 100644
+--- L2J_Mobius_CT_2.6_HighFive/dist/game/data/stats/npcs/18500-18599.xml
++++ L2J_Mobius_CT_2.6_HighFive/dist/game/data/stats/npcs/18500-18599.xml
+@@ -185,7 +185,7 @@
+ 				<run ground="1" />
+ 			</speed>
+ 		</stats>
+-		<status attackable="false" />
++		<status attackable="false" canMove="false" />
+ 		<skillList>
+ 			<skill id="4045" level="1" /> <!-- Resist Full Magic Attack -->
+ 			<skill id="4408" level="1" /> <!-- HP Increase (1x) -->
+diff --git L2J_Mobius_CT_2.6_HighFive/dist/game/data/stats/npcs/22300-22399.xml L2J_Mobius_CT_2.6_HighFive/dist/game/data/stats/npcs/22300-22399.xml
+index ea9e48a2ffa..96b37248c60 100644
+--- L2J_Mobius_CT_2.6_HighFive/dist/game/data/stats/npcs/22300-22399.xml
++++ L2J_Mobius_CT_2.6_HighFive/dist/game/data/stats/npcs/22300-22399.xml
+@@ -7390,7 +7390,7 @@
+ 			<height normal="31.5" />
+ 		</collision>
+ 	</npc>
+-	<npc id="22389" level="83" type="Folk" name="Foundry Spirit Guard">
++	<npc id="22389" level="83" type="Monster" name="Foundry Spirit Guard">
+ 		<!-- Confirmed CT2.5 -->
+ 		<parameters>
+ 			<param name="MoveAroundSocial" value="0" />
